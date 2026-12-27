@@ -2,155 +2,139 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0b6b63">
-<title>صوت المواطن – سيدي سليمان</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#0878df">
+<title>Ta3alam | تعلّم جدول الضرب</title>
 <style>
-:root{--green:#0b6b63;--green2:#0e887b;--ink:#173331;--muted:#607875;--bg:#f3f8f7;--line:#dce9e6;--white:#fff;--gold:#d5a84b}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Tahoma,Arial,sans-serif;color:var(--ink)}
-header{background:linear-gradient(135deg,#07574f,#118779);color:#fff;padding:28px 18px 34px;text-align:center;border-radius:0 0 26px 26px}
-.logo{width:62px;height:62px;border:2px solid #ffffffaa;border-radius:20px;margin:0 auto 12px;display:grid;place-items:center;font-size:30px;background:#ffffff18}
-h1{margin:0;font-size:25px}header p{margin:9px 0 0;color:#e1f5f1;font-size:14px}
-main{max-width:760px;margin:20px auto;padding:0 14px 36px}
-.tabs{display:flex;gap:8px;margin-bottom:14px}.tabs button{flex:1}
-button,.btn{border:0;border-radius:12px;padding:13px 15px;font-weight:bold;font-size:15px;cursor:pointer}
-.primary{background:var(--green);color:white}.secondary{background:#e4f1ee;color:var(--green)}.active{background:var(--green);color:#fff}
-.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;margin:12px 0;box-shadow:0 5px 18px #164c4410}
-h2{font-size:19px;margin:0 0 15px}.hint{color:var(--muted);font-size:13px;line-height:1.7}
-label{display:block;font-weight:bold;font-size:14px;margin:14px 0 7px}
-input,select,textarea{width:100%;padding:12px;border:1px solid #cbdcd8;border-radius:11px;font:inherit;background:#fff;color:var(--ink)}
-textarea{min-height:112px;resize:vertical}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.choice{display:flex;gap:8px;align-items:center;background:#f5faf9;padding:12px;border-radius:12px;border:1px solid var(--line)}
-.choice input{width:auto}
+:root{--blue:#0878df;--deep:#0751b5;--sky:#eaf6ff;--yellow:#ffd43b;--green:#18ad58;--ink:#17345b;--white:#fff;--red:#ef4545}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Tahoma,Arial,sans-serif;background:linear-gradient(180deg,#dff3ff,#f7fbff 55%,#e5f8dc);color:var(--ink)}
+button,input{font:inherit}button{border:0;cursor:pointer;font-weight:bold}
+.app{max-width:680px;margin:auto;padding:14px 14px 30px}
+.top{display:flex;align-items:center;justify-content:center;gap:12px;padding:10px}
+.logo{width:58px;height:58px;border-radius:18px;background:linear-gradient(145deg,#168bff,#064ab2);display:grid;place-items:center;color:white;font-size:30px;box-shadow:0 5px 0 #063e91}
+h1{font-size:25px;margin:0;color:#0751b5;text-shadow:0 2px #fff}
+.subtitle{text-align:center;color:#47729a;margin:0 0 14px;font-weight:bold}
+.panel{background:#fff;border:3px solid #c8e8ff;border-radius:25px;padding:20px;box-shadow:0 8px 0 #b8dff7,0 12px 25px #23649a18;margin:12px 0}
+h2{text-align:center;margin:4px 0 18px;color:#0751b5;font-size:23px}
+p{line-height:1.8}.muted{color:#66809b;font-size:14px;text-align:center}
+input{width:100%;padding:15px;border:2px solid #b9dff8;border-radius:15px;text-align:center;font-size:19px;outline:none}
+.btn{display:block;width:100%;padding:15px;border-radius:17px;color:#fff;font-size:19px;margin-top:13px;box-shadow:0 5px 0 #0751a8;background:linear-gradient(#20a0ff,#0870d7)}
+.btn.green{background:linear-gradient(#39d875,#0d9a48);box-shadow:0 5px 0 #08743a}
+.btn.gold{background:linear-gradient(#ffe66b,#ffad00);color:#633d00;box-shadow:0 5px 0 #c47b00}
+.btn.purple{background:linear-gradient(#c16cff,#8135d8);box-shadow:0 5px 0 #5c20a7}
+.btn:active,.answer:active{transform:translateY(3px);box-shadow:none}
 .hidden{display:none!important}
-.notice{padding:12px;border-radius:12px;background:#fff8e8;color:#74581b;font-size:13px;line-height:1.7;border:1px solid #f0dfb8}
-.success{background:#e9f7ef;color:#17633a;border:1px solid #bfe5cc;padding:15px;border-radius:12px;line-height:1.8}
-.item{border:1px solid var(--line);padding:13px;border-radius:13px;margin:10px 0;background:#fbfdfd}
-.badge{display:inline-block;padding:4px 9px;border-radius:20px;background:#e3f2ef;color:#0b6b63;font-size:12px}
-footer{text-align:center;color:#718985;font-size:12px;padding:18px}
-button:focus,input:focus,select:focus,textarea:focus{outline:2px solid #80c9be;outline-offset:1px}
-@media(max-width:540px){.row{grid-template-columns:1fr}h1{font-size:22px}}
+.stage{display:flex;align-items:center;gap:12px;padding:14px;margin:11px 0;border-radius:18px;color:#17345b;background:#f1f8ff;border:2px solid #d5edff;text-align:right;width:100%}
+.stage .star{font-size:27px}.stage strong{display:block;font-size:18px}.stage small{color:#57718e}
+.stage:nth-of-type(2){background:#fff9df}.stage:nth-of-type(3){background:#eaffef}.stage:nth-of-type(4){background:#f7edff}.stage:nth-of-type(5){background:#fff0e5}
+.stage:disabled{opacity:.48;filter:grayscale(.5)}
+.quizhead{display:flex;justify-content:space-between;gap:8px;align-items:center;font-weight:bold;color:#0751b5}
+.pill{background:#eaf5ff;padding:8px 12px;border-radius:30px}
+.progress{height:13px;background:#e2eff8;border-radius:20px;overflow:hidden;margin:15px 0}
+.bar{height:100%;width:0;background:linear-gradient(90deg,#16b65b,#a8e63c);transition:width .2s}
+.question{background:#fff5c9;border:2px solid #ffe27a;border-radius:20px;text-align:center;padding:22px 10px;margin:18px 0;font-size:35px;font-weight:bold;color:#4d3500;direction:ltr}
+.answers{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.answer{padding:17px;border-radius:17px;background:linear-gradient(#27a4ff,#0872dc);color:white;font-size:25px;box-shadow:0 5px 0 #0751a8}
+.answer:nth-child(2){background:linear-gradient(#36d878,#0e9a4a);box-shadow:0 5px 0 #08743a}
+.answer:nth-child(3){background:linear-gradient(#ffbd35,#f07800);box-shadow:0 5px 0 #b95700}
+.answer:nth-child(4){background:linear-gradient(#c16cff,#8135d8);box-shadow:0 5px 0 #5c20a7}
+.feedback{text-align:center;font-size:19px;font-weight:bold;min-height:35px;margin:12px 0}
+.score{text-align:center;font-size:22px;color:#0751b5;font-weight:bold}
+.trophy{text-align:center;font-size:76px}
+footer{text-align:center;color:#6583a1;font-size:12px;margin-top:18px}
+@media(max-width:420px){h1{font-size:21px}.panel{padding:15px}.question{font-size:31px}}
 </style>
 </head>
 <body>
-<header>
-  <div class="logo">📣</div>
-  <h1>صوت المواطن – سيدي سليمان</h1>
-  <p>معاً من أجل بلدية أفضل</p>
-</header>
-<main>
-  <div class="tabs">
-    <button id="reportTab" class="primary" onclick="showView('report')">إرسال تبليغ</button>
-    <button id="trackTab" class="secondary" onclick="showView('track')">متابعة تبليغ</button>
-    <button id="adminTab" class="secondary" onclick="showView('admin')">لوحة المشرف</button>
-  </div>
+<div class="app">
+ <div class="top"><div class="logo">✖️</div><div><h1>Ta3alam تعلّم</h1><div style="font-weight:bold;color:#e18b00">جدول الضرب ⭐</div></div></div>
+ <p class="subtitle">نتعلّم ونلعب وننجح!</p>
 
-  <section id="reportView">
-    <div class="card">
-      <h2>تقديم انشغال أو تبليغ</h2>
-      <p class="hint">اختر طريقة التبليغ، ثم اشرح المشكلة بدقة. لا تنشر معلومات شخصية لا ضرورة لها.</p>
-      <div class="row">
-        <div>
-          <label for="category">تصنيف التبليغ</label>
-          <select id="category">
-            <option>الطرقات والحفر</option><option>الإنارة العمومية</option>
-            <option>المياه الصالحة للشرب</option><option>الصرف الصحي</option>
-            <option>النظافة والبيئة</option><option>الصحة والمرافق</option>
-            <option>النقل والمدارس</option><option>التجاوزات والمخالفات</option>
-            <option>سوء التسيير أو شبهات فساد</option><option>انشغال آخر</option>
-          </select>
-        </div>
-        <div>
-          <label for="area">المنطقة / التجمع</label>
-          <input id="area" placeholder="مثال: العيايدة، موليا..." />
-        </div>
-      </div>
-      <label>طريقة التبليغ</label>
-      <div class="row">
-        <label class="choice"><input type="radio" name="identity" value="مجهول" checked onchange="toggleIdentity()"> مجهول الهوية</label>
-        <label class="choice"><input type="radio" name="identity" value="ببيانات المبلّغ" onchange="toggleIdentity()"> بالاسم ورقم الهاتف</label>
-      </div>
-      <div id="identityFields" class="hidden">
-        <div class="row">
-          <div><label for="person">الاسم</label><input id="person" autocomplete="name" placeholder="الاسم الكامل"></div>
-          <div><label for="phone">رقم الهاتف</label><input id="phone" inputmode="tel" placeholder="رقم الهاتف"></div>
-        </div>
-      </div>
-      <label for="details">تفاصيل التبليغ</label>
-      <textarea id="details" placeholder="صف المشكلة، مكانها، ومتى تمت ملاحظتها..." required></textarea>
-      <div class="row">
-        <div><label for="location">وصف الموقع (اختياري)</label><input id="location" placeholder="شارع، معلم قريب..."></div>
-        <div><label for="files">صور أو فيديو (اختياري)</label><input id="files" type="file" accept="image/*,video/*" multiple></div>
-      </div>
-      <p class="hint">هذه نسخة تجريبية: لا يتم رفع المرفقات إلى خادم، ولا يتم إرسال الموقع تلقائياً.</p>
-      <div class="notice">تنبيه: لا تستخدم المنصة للحالات الاستعجالية أو الخطر الفوري. اتصل بالجهات المختصة مباشرة. كما أن البلاغات المتعلقة بالفساد أو المخالفات ينبغي توجيهها إلى الجهات الرسمية المختصة، ولا تُعد هذه المنصة جهة تحقيق.</div>
-      <p style="margin-top:16px"><button class="primary" style="width:100%" onclick="submitReport()">إرسال التبليغ التجريبي</button></p>
-      <div id="submitResult"></div>
-    </div>
-  </section>
+ <section id="home" class="panel">
+  <h2>مرحباً يا بطل! 👋</h2>
+  <p class="muted">أدخل اسمك لنبدأ رحلة تعلّم جدول الضرب عبر خمس مراحل ممتعة.</p>
+  <label for="studentName" style="display:block;margin:15px 0 8px;font-weight:bold">اسم التلميذ</label>
+  <input id="studentName" maxlength="30" placeholder="اكتب اسمك هنا" autocomplete="name">
+  <button class="btn green" onclick="startGame()">ابدأ اللعبة ▶</button>
+  <p class="muted">إعداد وتقديم المعلم: <strong>أحمد قاسمي</strong></p>
+ </section>
 
-  <section id="trackView" class="hidden">
-    <div class="card">
-      <h2>متابعة التبليغ</h2>
-      <label for="trackCode">رقم التبليغ</label>
-      <input id="trackCode" placeholder="مثال: SSM-123456">
-      <p style="margin-top:14px"><button class="primary" onclick="trackReport()">بحث</button></p>
-      <div id="trackResult"></div>
-      <p class="hint">في هذه النسخة التجريبية، المتابعة متاحة فقط على نفس المتصفح والجهاز الذي أُرسل منه التبليغ.</p>
-    </div>
-  </section>
+ <section id="levels" class="panel hidden">
+  <h2>أهلاً <span id="welcomeName"></span> 🌟</h2>
+  <p class="muted">اختر المرحلة. أكمل عشر مسائل للانتقال إلى المرحلة التالية.</p>
+  <div id="stageList"></div>
+  <div class="score">مجموع نقاطك: <span id="totalScore">0</span> ⭐</div>
+  <button class="btn" onclick="goHome()">تغيير الاسم</button>
+ </section>
 
-  <section id="adminView" class="hidden">
-    <div class="card">
-      <h2>لوحة المشرف – عرض تجريبي محلي</h2>
-      <div class="notice">هذه اللوحة غير محمية بتسجيل دخول حقيقي. لا تستخدمها لاستقبال بلاغات حقيقية أو بيانات حساسة قبل إنشاء خادم آمن ونظام صلاحيات.</div>
-      <p style="margin:14px 0"><button class="secondary" onclick="renderAdmin()">تحديث القائمة</button> <button class="secondary" onclick="exportData()">تصدير بيانات التجربة</button></p>
-      <div id="adminList"></div>
-    </div>
-  </section>
-</main>
-<footer>صوت المواطن – سيدي سليمان | نموذج أولي غير رسمي وغير تابع إدارياً للبلدية</footer>
+ <section id="quiz" class="panel hidden">
+  <div class="quizhead"><span id="quizStage">المرحلة الأولى</span><span class="pill">⭐ <span id="score">0</span></span></div>
+  <div class="progress"><div id="progressBar" class="bar"></div></div>
+  <div class="quizhead"><span id="questionCount">السؤال 1 من 10</span><span class="pill">🏅 <span id="stageScore">0</span></span></div>
+  <div class="question" id="question">2 × 3 = ؟</div>
+  <div class="answers" id="answers"></div>
+  <div id="feedback" class="feedback" aria-live="polite"></div>
+  <button id="nextBtn" class="btn green hidden" onclick="nextQuestion()">السؤال التالي ←</button>
+  <button class="btn" style="background:#7894ad;box-shadow:0 5px 0 #526e86" onclick="showLevels()">العودة للمراحل</button>
+ </section>
+
+ <section id="result" class="panel hidden">
+  <div class="trophy">🏆</div><h2 id="resultTitle">أحسنت!</h2>
+  <p class="score">نتيجتك: <span id="finalScore">0</span> من 100 ⭐</p>
+  <p id="resultMessage" class="muted"></p>
+  <button id="continueBtn" class="btn green" onclick="continueStages()">المرحلة التالية</button>
+  <button class="btn" onclick="showLevels()">العودة إلى المراحل</button>
+ </section>
+
+ <section id="finish" class="panel hidden">
+  <div class="trophy">🏆🎉🏆</div><h2>تهانينا يا <span id="finishName"></span>!</h2>
+  <p class="muted" style="font-size:18px">لقد أكملت المراحل الخمس بنجاح وأصبحت متمكناً من جدول الضرب. واصل التعلّم والتفوّق!</p>
+  <div class="score">مجموع نقاطك: <span id="finishScore"></span> ⭐</div>
+  <div style="background:#fff3c4;border-radius:18px;padding:18px;text-align:center;margin-top:18px"><div style="font-size:14px">معلمك</div><strong style="font-size:25px">أحمد قاسمي</strong> ❤️</div>
+  <button class="btn purple" onclick="restartGame()">العب من جديد</button>
+ </section>
+ <footer>لعبة تعليمية تفاعلية — المعلم أحمد قاسمي</footer>
+</div>
 <script>
-const KEY='sawt_sidi_slimane_demo_v1';
-function getReports(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}}
-function saveReports(a){localStorage.setItem(KEY,JSON.stringify(a))}
-function showView(v){
- ['report','track','admin'].forEach(x=>document.getElementById(x+'View').classList.toggle('hidden',x!==v));
- document.getElementById('reportTab').className=v==='report'?'primary':'secondary';
- document.getElementById('trackTab').className=v==='track'?'primary':'secondary';
- document.getElementById('adminTab').className=v==='admin'?'primary':'secondary';
- if(v==='admin')renderAdmin();
+const stages=[
+ {name:'المرحلة الأولى',desc:'جدول الضرب من 1 إلى 2',max:2},
+ {name:'المرحلة الثانية',desc:'جدول الضرب من 1 إلى 3',max:3},
+ {name:'المرحلة الثالثة',desc:'جدول الضرب من 1 إلى 5',max:5},
+ {name:'المرحلة الرابعة',desc:'جدول الضرب من 1 إلى 7',max:7},
+ {name:'المرحلة الخامسة',desc:'جدول الضرب من 1 إلى 10',max:10}
+];
+let student='',stageIndex=0,qIndex=0,stagePoints=0,totalPoints=0,questions=[],answered=false,completed=[false,false,false,false,false];
+const $=id=>document.getElementById(id);
+function show(id){['home','levels','quiz','result','finish'].forEach(x=>$(x).classList.toggle('hidden',x!==id))}
+function startGame(){const n=$('studentName').value.trim();if(!n){alert('من فضلك اكتب اسمك أولاً.');$('studentName').focus();return}student=n;$('welcomeName').textContent=student;showLevels()}
+function goHome(){$('studentName').value=student;show('home')}
+function showLevels(){renderStages();show('levels')}
+function renderStages(){
+ $('stageList').innerHTML='';
+ stages.forEach((s,i)=>{const unlocked=i===0||completed[i-1];const b=document.createElement('button');b.className='stage';b.disabled=!unlocked;b.innerHTML=`<span class="star">${completed[i]?'🌟':'⭐'}</span><span><strong>${s.name}</strong><small>${s.desc}${completed[i]?' — مكتملة ✓':unlocked?'':' — مقفلة 🔒'}</small></span><span style="margin-right:auto;font-size:22px">${unlocked?'❯':'🔒'}</span>`;b.onclick=()=>beginStage(i);$('stageList').appendChild(b)});
+ $('totalScore').textContent=totalPoints;
 }
-function toggleIdentity(){
- const val=document.querySelector('input[name="identity"]:checked').value;
- document.getElementById('identityFields').classList.toggle('hidden',val!=='ببيانات المبلّغ');
+function beginStage(i){stageIndex=i;qIndex=0;stagePoints=0;questions=makeQuestions(stages[i].max);show('quiz');renderQuestion()}
+function makeQuestions(max){
+ let arr=[];for(let a=1;a<=max;a++)for(let b=1;b<=10;b++)arr.push({a,b,answer:a*b});
+ for(let i=arr.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[arr[i],arr[j]]=[arr[j],arr[i]]}
+ return arr.slice(0,10);
 }
-function submitReport(){
- const details=document.getElementById('details').value.trim();
- if(!details){alert('يرجى كتابة تفاصيل التبليغ.');return}
- const identity=document.querySelector('input[name="identity"]:checked').value;
- const person=document.getElementById('person').value.trim();
- const phone=document.getElementById('phone').value.trim();
- if(identity!=='مجهول'&&(!person||!phone)){alert('يرجى إدخال الاسم ورقم الهاتف أو اختيار التبليغ المجهول.');return}
- const code='SSM-'+Math.floor(100000+Math.random()*900000);
- const f=document.getElementById('files').files;
- const report={code,category:document.getElementById('category').value,area:document.getElementById('area').value.trim(),identity,person:identity==='مجهول'?'':person,phone:identity==='مجهول'?'':phone,details,location:document.getElementById('location').value.trim(),attachments:Array.from(f).map(x=>x.name),status:'جديد',date:new Date().toLocaleString('ar-DZ')};
- const all=getReports();all.unshift(report);saveReports(all);
- document.getElementById('submitResult').innerHTML='<div class="success">تم حفظ التبليغ في هذا المتصفح كتجربة.<br><strong>رقم التبليغ: '+code+'</strong><br>احتفظ بالرقم لمتابعته. هذا الإرسال لم يصل إلى أي جهة أو شخص.</div>';
- document.getElementById('details').value='';
+function renderQuestion(){
+ answered=false;const q=questions[qIndex];$('quizStage').textContent=stages[stageIndex].name;$('score').textContent=totalPoints;$('stageScore').textContent=stagePoints;$('questionCount').textContent=`السؤال ${qIndex+1} من 10`;$('progressBar').style.width=(qIndex*10)+'%';$('question').textContent=`${q.a} × ${q.b} = ؟`;$('feedback').textContent='';$('nextBtn').classList.add('hidden');
+ let opts=new Set([q.answer]);while(opts.size<4){let v=Math.max(1,q.answer+Math.floor(Math.random()*11)-5);opts.add(v)}let choices=[...opts].sort(()=>Math.random()-.5);$('answers').innerHTML='';
+ choices.forEach(v=>{let b=document.createElement('button');b.className='answer';b.textContent=v;b.onclick=()=>chooseAnswer(v,b);$('answers').appendChild(b)});
 }
-function trackReport(){
- const code=document.getElementById('trackCode').value.trim().toUpperCase();
- const r=getReports().find(x=>x.code===code);
- document.getElementById('trackResult').innerHTML=r?'<div class="item"><b>'+r.code+'</b><br>'+r.category+' – '+r.area+'<p>'+r.details+'</p><span class="badge">'+r.status+'</span><p class="hint">'+r.date+'</p></div>':'<p class="hint">لم يُعثر على هذا الرقم في بيانات هذا المتصفح.</p>';
+function chooseAnswer(v,btn){if(answered)return;answered=true;const q=questions[qIndex];document.querySelectorAll('.answer').forEach(b=>b.disabled=true);
+ if(v===q.answer){stagePoints+=10;$('feedback').textContent='إجابة صحيحة! أحسنت 🎉';$('feedback').style.color='#10964a'}else{$('feedback').textContent=`ليست صحيحة. الإجابة هي ${q.answer}`;$('feedback').style.color='#d43c3c'}
+ $('stageScore').textContent=stagePoints;$('progressBar').style.width=((qIndex+1)*10)+'%';$('nextBtn').textContent=qIndex===9?'عرض النتيجة':'السؤال التالي ←';$('nextBtn').classList.remove('hidden');
 }
-function renderAdmin(){
- const list=getReports();
- document.getElementById('adminList').innerHTML=list.length?list.map(r=>'<div class="item"><b>'+r.code+'</b> <span class="badge">'+r.status+'</span><p>'+r.category+' – '+(r.area||'دون تحديد منطقة')+'</p><p>'+escapeHtml(r.details)+'</p><p class="hint">نوع الهوية: '+r.identity+' | '+r.date+'</p><label>تحديث الحالة</label><select onchange="setStatus(\''+r.code+'\',this.value)"><option '+(r.status==='جديد'?'selected':'')+'>جديد</option><option '+(r.status==='قيد المعالجة'?'selected':'')+'>قيد المعالجة</option><option '+(r.status==='تمت المعالجة'?'selected':'')+'>تمت المعالجة</option></select></div>').join(''):'<p class="hint">لا توجد تبليغات تجريبية محفوظة على هذا المتصفح.</p>';
-}
-function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function setStatus(code,status){const a=getReports();const r=a.find(x=>x.code===code);if(r){r.status=status;saveReports(a);renderAdmin()}}
-function exportData(){const blob=new Blob([JSON.stringify(getReports(),null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='sawt-citizen-demo.json';a.click();URL.revokeObjectURL(a.href)}
+function nextQuestion(){if(!answered)return;if(qIndex<9){qIndex++;renderQuestion()}else{finishStage()}}
+function finishStage(){totalPoints+=stagePoints;completed[stageIndex]=true;$('finalScore').textContent=stagePoints;$('resultTitle').textContent=stagePoints>=70?'أحسنت يا بطل! 🌟':'واصل التدريب يا '+student+' 💪';$('resultMessage').textContent=`${student}، أنهيت ${stages[stageIndex].name}. ${stagePoints>=70?'نتيجة رائعة!':'يمكنك إعادة المرحلة لتحسين نتيجتك.'}`;$('continueBtn').textContent=stageIndex===4?'إنهاء اللعبة':'المرحلة التالية';show('result')}
+function continueStages(){if(stageIndex===4){$('finishName').textContent=student;$('finishScore').textContent=totalPoints;show('finish')}else{showLevels()}}
+function restartGame(){completed=[false,false,false,false,false];totalPoints=0;stagePoints=0;showLevels()}
+function showLevelsFromResult(){showLevels()}
+function showLevels(){renderStages();show('levels')}
 </script>
-</body></html>
+</body>
+</html>
